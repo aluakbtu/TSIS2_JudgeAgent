@@ -1,0 +1,7 @@
+Write a Python function to parse a CSV file.
+
+The function must:
+1. Handle FileNotFoundError.
+2. Return a list of dictionaries.
+3. Use the built-in csv module.
+4. Avoid using eval() or unsafe file operations.
